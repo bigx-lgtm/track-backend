@@ -1,0 +1,17 @@
+{
+  "name": "track-backend",
+  "version": "1.0.0",
+  "description": "Track. expense app backend — handles Anthropic API calls safely",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
